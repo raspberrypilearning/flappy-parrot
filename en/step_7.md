@@ -12,7 +12,7 @@ Import a sound from the library that you want to play when Flappy collides with 
 
 --- /task ---
 
-A `wait until`{:class="block3control"} block is necessart to check whether Flappy is `touching the pipes`{:class="block3sensing"} `or`{:class="block3operators"} `touching the edge`{:class="block3sensing"}.
+A `wait until`{:class="block3control"} block is necessary to check whether Flappy is `touching the pipes`{:class="block3sensing"} `or`{:class="block3operators"} `touching the edge`{:class="block3sensing"}.
 
 --- task ---
 
